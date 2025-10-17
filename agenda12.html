@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Sites Favoritos - Manuelly Businari</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #6c63ff;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            padding: 40px;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+        }
+
+        .card img {
+            width: 100%;
+            height: auto;
+        }
+
+        .card h2 {
+            margin: 15px 0 10px;
+            color: #333;
+        }
+
+        .card a {
+            display: inline-block;
+            margin-bottom: 20px;
+            padding: 10px 20px;
+            background-color: #6c63ff;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .card a:hover {
+            background-color: #554ee6;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                font-size: 1.2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Meus Sites Favoritos: Manuelly Businari</h1>
+    </header>
+
+    <div class="container">
+        <!-- Site 1 -->
+        <div class="card">
+            <img src="guitarflash.jpg" alt="Guitar Flash">
+            <h2>Guitar Flash</h2>
+            <a href="https://guitarflash.com/?gfcMus=U3UJ3NJJ9T4R#google_vignette" target="_blank">Visitar site</a>
+        </div>
+
+        <!-- Site 2 -->
+        <div class="card">
+            <img src="bangtan7br.jpg" alt="Bangtan 7 BR">
+            <h2>Bangtan 7 BR</h2>
+            <a href="https://www.bangtan7br.com/" target="_blank">Visitar site</a>
+        </div>
+
+        <!-- Site 3 -->
+        <div class="card">
+            <img src="pinterest.jpg" alt="Pinterest">
+            <h2>Pinterest</h2>
+            <a href="https://br.pinterest.com/" target="_blank">Visitar site</a>
+        </div>
+
+        <!-- Site 4 -->
+        <div class="card">
+            <img src="spotify.jpg" alt="Spotify">
+            <h2>Spotify</h2>
+            <a href="https://open.spotify.com/intl-pt" target="_blank">Visitar site</a>
+        </div>
+
+        <!-- Site 5 -->
+        <div class="card">
+            <img src="shopee.jpg" alt="Shopee">
+            <h2>Shopee</h2>
+            <a href="https://shopee.com.br/?gad_source=1&gclid=CjwKCAjwyfe4BhAWEiwAkIL8sNDemdVw-Ag7tBODsApOITfaZa9s-IZ8FL03qkiKFawvjy8_sdLxrxoCZOUQAvD_BwE" target="_blank">Visitar site</a>
+        </div>
+    </div>
+</body>
+</html>
